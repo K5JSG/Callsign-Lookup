@@ -39,6 +39,9 @@ VersionInfoVersion={#MyAppVersion}
 
 DefaultDirName={autopf}\{#MyAppPublisher}\{#MyAppName}
 DefaultGroupName={#MyAppPublisher}\{#MyAppName}
+; Without this an upgrade reuses the Start menu folder saved by the last install
+; (Inno's 'Icon Group'), so the K5JSG folder above was ignored in 1.13.2.
+UsePreviousGroup=no
 DisableProgramGroupPage=yes
 DisableDirPage=no
 AllowNoIcons=yes
