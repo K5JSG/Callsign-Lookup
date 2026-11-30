@@ -16,7 +16,7 @@ The **Grid Square** box is the exception: if the grid on the QRZ record is wrong
 
 If you log with HRD Logbook, it can also fill in the QSO you have open there, or a whole selection of QSOs at once: see [Filling in a QSO in HRD Logbook](#filling-in-a-qso-in-hrd-logbook) and [Filling many QSOs at once](#filling-many-qsos-at-once).
 
-Built by Jeremy S. Gaynor, K5JSG.
+Built by K5JSG.
 
 ## Filling in a QSO in HRD Logbook
 

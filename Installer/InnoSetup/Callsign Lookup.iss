@@ -38,7 +38,7 @@ AppUpdatesURL={#MyAppURL}/releases
 VersionInfoVersion={#MyAppVersion}
 
 DefaultDirName={autopf}\{#MyAppPublisher}\{#MyAppName}
-DefaultGroupName={#MyAppName}
+DefaultGroupName={#MyAppPublisher}\{#MyAppName}
 DisableProgramGroupPage=yes
 DisableDirPage=no
 AllowNoIcons=yes
@@ -78,6 +78,11 @@ Name: "desktopicon"; Description: "Create a &desktop shortcut"; \
 Source: "..\..\publish\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\..\publish\Data\*.json"; DestDir: "{app}\Data"; Flags: ignoreversion
 Source: "..\..\License.txt"; DestDir: "{app}"; Flags: ignoreversion
+
+[InstallDelete]
+; Start menu items moved into K5JSG\Callsign Lookup (1.13.2). Remove the old
+; top-level folder so an upgrade leaves one set of shortcuts.
+Type: filesandordirs; Name: "{autoprograms}\{#MyAppName}"
 
 [Icons]
 ; The desktop shortcut must come BEFORE the Start menu ones. When it was
