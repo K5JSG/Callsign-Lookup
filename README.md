@@ -180,3 +180,5 @@ This publishes a self-contained, single-file executable plus its `Data` folder t
 ## License
 
 GNU General Public License v3.0; see [License.txt](License.txt).
+
+Copyright © 2026 Jeremy S. Gaynor, K5JSG. All rights reserved.

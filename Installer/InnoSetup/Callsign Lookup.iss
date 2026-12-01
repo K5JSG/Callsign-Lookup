@@ -1,4 +1,4 @@
-; ===================================================================
+﻿; ===================================================================
 ;  Callsign Lookup - installer
 ;
 ;  Build with Inno Setup 6 or newer (run from the repo root):
@@ -32,6 +32,7 @@ AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppVerName={#MyAppName} {#MyAppVersion}
 AppPublisher={#MyAppPublisher}
+AppCopyright=Copyright © 2026 Jeremy S. Gaynor, K5JSG. All rights reserved.
 AppPublisherURL={#MyAppURL}
 AppSupportURL={#MyAppURL}/issues
 AppUpdatesURL={#MyAppURL}/releases

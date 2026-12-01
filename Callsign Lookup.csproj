@@ -12,9 +12,9 @@
          Logbook's log entry window - see Services/Hrd/HrdEditWindow.cs. -->
     <UseWPF>true</UseWPF>
     <ImplicitUsings>enable</ImplicitUsings>
-    <Authors>K5JSG</Authors>
+    <Authors>Jeremy S. Gaynor</Authors>
     <Company>K5JSG</Company>
-    <Copyright>Copyright © 2026 K5JSG. All Rights Reserved.</Copyright>
+    <Copyright>Copyright © 2026 Jeremy S. Gaynor, K5JSG. All rights reserved.</Copyright>
     <!-- No build paths (they hold the Windows user name) in the shipped exe:
          no PDB path in Release, and source paths mapped to a neutral root. -->
     <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
@@ -22,7 +22,7 @@
     <Description>Looks up a callsign on QRZ.com and works out the station's 6-character grid square, county, CQ zone, ITU zone, ARRL section and IOTA island from its location.</Description>
     <PlatformTarget>AnyCPU</PlatformTarget>
     <ApplicationIcon>logo.ico</ApplicationIcon>
-    <Version>1.13.3</Version>
+    <Version>1.13.4</Version>
   </PropertyGroup>
 
   <ItemGroup>
